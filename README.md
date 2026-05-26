@@ -22,7 +22,7 @@ Aspiring MERN Stack Developer | Passionate about building and deploying full-sta
 
 ## 🚀 Projects
 - [StayConnect](link)
-- [WasteManagement](link)
+- [ShopDigital](link)
 
 ## 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
