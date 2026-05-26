@@ -21,8 +21,8 @@ Aspiring MERN Stack Developer | Passionate about building and deploying full-sta
 
 
 ## 🚀 Projects
-- [StayConnect](link)
-- [ShopDigital](link)
+- [StayConnect]([link](https://github.com/adityadhikale01/)StayConnect)
+- [ShopDigital](https://github.com/adityadhikale01/ShopDigital)
 
 ## 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
