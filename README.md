@@ -21,7 +21,7 @@ Aspiring MERN Stack Developer | Passionate about building and deploying full-sta
 
 
 ## 🚀 Projects
-- [StayConnect]([link](https://github.com/adityadhikale01/)StayConnect)
+- [StayConnect]([link](https://github.com/adityadhikale01/)StayConnect-ejs-based)
 - [ShopDigital](https://github.com/adityadhikale01/ShopDigital)
 
 ## 📊 GitHub Stats
