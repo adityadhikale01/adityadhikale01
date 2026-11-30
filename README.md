@@ -1,111 +1,77 @@
-# Hi 👋, I'm Aditya Dhikale
+# Hi, I'm Aditya 👋
 
-### Computer Engineering Student | Full Stack Developer | Building Real-World SaaS Products
+**Computer Engineering Student | MERN Stack Developer**
 
-I'm passionate about creating scalable web applications and solving real-world problems through technology.
+I build full-stack web applications and enjoy turning practical problems into useful software. My current focus is React, Node.js, Express, MongoDB, REST APIs, authentication, and building reliable user-facing features.
 
-Currently building projects with the **MERN Stack**, learning **Cloud Computing**, **IoT**, and preparing for **GATE** while working toward launching my own SaaS products.
-
----
-
-## 🚀 Tech Stack
-
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
+- 🎓 T.Y. B.Tech Computer Engineering
+- 💻 Working with the MERN stack
+- 🤖 Learning and exploring fundamental machine learning concepts
+- 🌱 Improving my skills in backend development, problem-solving, and software engineering
+- 🤝 Open to internship opportunities and collaborative projects
 
 ---
 
-# Featured Projects
+## Featured Projects
 
-## 🏠 StayConnect
+### 1. ACES KBTCOE — Club & Event Management Website
+A full-stack platform for a college technical club, designed to manage club activities and event registrations.
 
-A full-stack accommodation booking platform inspired by Airbnb.
+- Event registration and management workflows
+- Role-based access for administrators and club members
+- Email notifications and OTP-based email verification
+- Registration payment-proof submission and QR-based ticket emails
 
-**Tech Stack**
+**Tech:** React, Vite, Node.js, Express, MongoDB  
+[View repository](https://github.com/adityadhikale01/ACES-WEBSITE)
 
-- React
-- Node.js
-- Express
-- MongoDB
-- JWT Authentication
+### 2. StayConnect — Accommodation Listing Platform
+A full-stack accommodation listing application with user authentication and property-related workflows.
 
-**Features**
+- User authentication
+- Property listings and listing management
+- Reviews and map-based location features
+- Image uploads using Cloudinary
 
-- Authentication
-- Property Listings
-- Reviews
-- Search & Filters
-- Responsive UI
+**Tech:** React, Node.js, Express, MongoDB, JWT  
+[View repository](https://github.com/adityadhikale01/StayConnect_React) · [Live demo](https://stay-connect-react-ffme.vercel.app/)
 
-🔗 Repository:
-https://github.com/adityadhikale01/StayConnect-ejs-based
+### 3. JanSolve Community
+A civic-tech project focused on helping communities share local issues and follow community problem-solving activity.
 
----
+- Community feed and challenge reporting
+- Comments and engagement features
+- Location/map-based issue context
+- Moderation and resolution-oriented workflows
 
-## 🛒 ShopDigital
+**Tech:** JavaScript, React, Node.js, Express, MongoDB  
+[View repository](https://github.com/adityadhikale01/JanSolveCommunity)
 
-A digital platform helping local shops manage products and customers.
+### 4. Personal Portfolio Website
+A React + Vite frontend with an Express and MongoDB backend, including project-management and contact-management functionality. The public-facing profile content is still being personalized.
 
-**Tech Stack**
-
-- MERN Stack
-
-**Features**
-
-- Product Management
-- User Authentication
-- Dashboard
-
-🔗 Repository:
-https://github.com/adityadhikale01/ShopDigital
+**Tech:** React, Vite, Tailwind CSS, Node.js, Express, MongoDB  
+[View repository](https://github.com/adityadhikale01/Portfolio-Website)
 
 ---
 
-# Currently Learning
+## Tech Stack
 
-- Cloud Computing
-- IoT
-- System Design
-- Data Structures & Algorithms
-
----
-
-# GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityadhikale01&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityadhikale01&layout=compact&theme=tokyonight)
+**Languages:** JavaScript, Python, C, C++  
+**Frontend:** React, HTML, CSS, Vite, Tailwind CSS  
+**Backend:** Node.js, Express.js, REST APIs  
+**Database:** MongoDB, Mongoose  
+**Tools:** Git, GitHub, VS Code
 
 ---
 
-# Connect With Me
+## Other Repositories
 
-- LinkedIn: (www.linkedin.com/in/aditya-dhikale01)
-- Portfolio: (Coming Soon)
-- Email: adityandhikale@gmail.com
+I also keep smaller experiments and learning projects on GitHub. Some are works in progress or practice repositories, and I’m gradually improving their documentation.
+
+---
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/aditya-dhikale01)
+- [GitHub](https://github.com/adityadhikale01)
