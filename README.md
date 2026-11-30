@@ -35,7 +35,7 @@
         <li>Email notifications and OTP verification</li>
         <li>Payment-proof submission and QR ticket emails</li>
       </ul>
-      <a href="https://github.com/adityadhikale01/ACES-WEBSITE"><strong>View repository →</strong></a>  · <a href="https://stay-connect-react-ffme.vercel.app/"><strong>Live demo →</strong></a>
+      <a href="https://github.com/adityadhikale01/ACES-WEBSITE"><strong>View repository →</strong></a>  · <a href="https://aces-website-eight.vercel.app/"><strong>Live demo →</strong></a>
     </td>
     <td width="50%" valign="top">
       <h3>StayConnect</h3>
