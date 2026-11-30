@@ -69,7 +69,7 @@
         <li>Project management functionality</li>
         <li>Contact management functionality</li>
       </ul>
-      <a href="https://github.com/adityadhikale01/Portfolio-Website"><strong>View repository →</strong></a>
+      <a href="https://github.com/adityadhikale01/Portfolio-Website"><strong>View repository →</strong></a> .  <a href="https://adityadhikale01.vercel.app/"><strong>Live demo →</strong></a>
     </td>
   </tr>
 </table>
