@@ -62,7 +62,7 @@
       <a href="https://github.com/adityadhikale01/JanSolveCommunity"><strong>View repository →</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>Personal Portfolio</h3>
+      <h3>Admin-Based Portfolio</h3>
       <p>A portfolio project with a React + Vite frontend and an Express + MongoDB backend.</p>
       <p><img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express" /></p>
       <ul>
