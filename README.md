@@ -46,7 +46,7 @@
         <li>Reviews and map-based location features</li>
         <li>Image uploads with Cloudinary</li>
       </ul>
-      <a href="https://github.com/adityadhikale01/StayConnect_React"><strong>Repository →</strong></a> · <a href="https://stay-connect-react-ffme.vercel.app/"><strong>Live demo →</strong></a>
+      <a href="https://github.com/adityadhikale01/StayConnect_React"><strong>Repository →</strong></a> · <a href="https://stay-connect-react.vercel.app/"><strong>Live demo →</strong></a>
     </td>
   </tr>
   <tr>
